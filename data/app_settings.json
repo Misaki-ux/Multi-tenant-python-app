@@ -1,0 +1,26 @@
+{
+  "app_name": "Multi-Tenant Toolkit",
+  "version": "1.0.0",
+  "window_width": 1200,
+  "window_height": 800,
+  "min_width": 900,
+  "min_height": 600,
+  "auto_lock_enabled": true,
+  "auto_lock_minutes": 15,
+  "clipboard_clear_seconds": 30,
+  "theme": "dark",
+  "accent_colors": {
+    "blue": "#2196F3",
+    "purple": "#9C27B0",
+    "green": "#4CAF50",
+    "orange": "#FF9800",
+    "red": "#F44336"
+  },
+  "default_accent": "red",
+  "language": "EN",
+  "resolution": "1366x768",
+  "homeflix_manual_ip": "192.168.1.132",
+  "homeflix_port": 5000,
+  "network_interface": "0.0.0.0",
+  "network_port": 5000
+}

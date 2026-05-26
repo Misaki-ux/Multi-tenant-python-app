@@ -3,6 +3,9 @@
 A comprehensive, production-ready, offline desktop application built with Python and Tkinter. Features multiple utility tools with secure multi-user support and encrypted data storage.
 
 ## ✨ Features
+<img width="1328" height="756" alt="image" src="https://github.com/user-attachments/assets/c4c26671-5be7-4c30-8ab0-c5e657951103" />
+<img width="1313" height="637" alt="image" src="https://github.com/user-attachments/assets/3f61bc89-d181-43e8-8c07-43edf87a25b2" />
+<img width="1268" height="353" alt="image" src="https://github.com/user-attachments/assets/e46a58dc-8d4f-4d16-8432-52d163016fcc" />
 
 ### 🔐 Multi-Tenant System
 - Secure user authentication with bcrypt password hashing
@@ -101,7 +104,7 @@ A comprehensive, production-ready, offline desktop application built with Python
     - Automatic old backup cleanup
     - Backup metadata tracking
 
-14. **Homeflix** 🎥
+14. **Homeflix** 🎥 WIP - IN DEVELOPMENT ... 
     - Netflix-style interface for local video files
     - Scan and categorize local video libraries
     - Cast videos directly to network devices (Chromecast/Smart TVs)
